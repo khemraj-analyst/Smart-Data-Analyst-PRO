@@ -19,3 +19,8 @@ Windows 10 / 11
 
 ## Download
 Visit the Releases section to download the application.
+
+**Author**
+
+Khemraj
+(Connect with me) (https://www.linkedin.com/in/khemraj-analyst/)
