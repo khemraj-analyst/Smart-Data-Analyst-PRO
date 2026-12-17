@@ -20,7 +20,14 @@ Windows 10 / 11
 ## Download
 Visit the Releases section to download the application.
 
-**Author**
+## 👨‍💻 Author
 
-Khemraj
-(Connect with me) (https://www.linkedin.com/in/khemraj-analyst/)
+**Khemraj**
+
+Aspiring Data Analyst
+
+[LinkedIn](https://www.linkedin.com/in/khemraj-analyst/)
+
+**Skills:** Excel | SQL | Power BI | Python
+
+**GitHub:** [khemraj-analyst](https://github.com/khemraj-analyst)
